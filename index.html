@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v=2">
 </head>
 <body>
 <a class="saltar" href="#proyectos">Ir a los proyectos</a>
@@ -24,33 +24,91 @@
 <nav class="barra" aria-label="Secciones">
   <div class="ancho">
     <a class="yo" href="#inicio">Juan David <span>López</span></a>
-    <a href="#proyectos">Proyectos</a>
     <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
     <a href="#contacto">Contacto</a>
   </div>
 </nav>
 
 <main>
-<section class="portada ancho" id="inicio">
-  <div class="texto">
-    <h1>Juan David López Estupiñán</h1>
-    <p class="oficio">Desarrollador de software. Diseño agentes de IA y la arquitectura que los sostiene.</p>
-    <p>Egresado de Ingeniería de Sistemas e Informática de la Universidad Pontificia Bolivariana, en Bucaramanga, con grado previsto para inicios de 2027. Aquí se puede ver en funcionamiento lo que he construido.</p>
-    <div class="acciones">
-      <a class="boton" href="#proyectos">Ver los proyectos</a>
-      <a href="mailto:juandavid.jdlea@gmail.com">Escribirme</a>
-      <a href="https://github.com/JD93Lopez">GitHub</a>
+<section class="portada" id="inicio">
+  <div class="ancho">
+    <h1><span class="l"><span>Juan David</span></span> <span class="l"><span>López Estupiñán</span></span></h1>
+    <div class="quien">
+      <p class="oficio">Desarrollador de software. Diseño agentes de IA y la arquitectura que los sostiene.</p>
+      <div class="acciones">
+        <a class="boton" href="#proyectos">Ver los proyectos</a>
+        <a href="mailto:juandavid.jdlea@gmail.com">Escribirme</a>
+        <a href="https://github.com/JD93Lopez">GitHub</a>
+      </div>
     </div>
-  </div>
-  <div class="recorrido" data-videos>
-    <video src="medios/recorrido.mp4" muted loop playsinline preload="metadata" aria-label="Recorrido corto por siete de los proyectos"></video>
-    <div class="tramos"></div>
-    <div class="pie"><span class="tipo personal">Proyecto personal</span><a href="#velozmente">VelozMente</a><button class="pausa" type="button">Pausar</button></div>
+    <div class="mesa" role="group" aria-label="Demostración: cómo se reparte un pedido entre varios agentes">
+      <div class="mesa-barra">
+        <div class="escenas" role="group" aria-label="Elegir un ejemplo"></div>
+        <a class="ver" href="#teamnotes">Ver TeamNotes</a>
+      </div>
+      <div class="flujo">
+        <svg class="hilos" aria-hidden="true"></svg>
+        <div class="pide"><small>La persona pide</small><p class="frase"></p></div>
+        <ul class="agentes"></ul>
+        <ul class="salidas"></ul>
+      </div>
+      <p class="lectura" aria-live="off"></p>
+    </div>
   </div>
 </section>
 
+<section class="experiencia ancho" id="experiencia">
+  <h2>Experiencia</h2>
+  <div class="linea" aria-label="Línea de tiempo de mayo a diciembre de 2026">
+    <ol class="meses" aria-hidden="true"><li>May</li><li>Jun</li><li>Jul</li><li>Ago</li><li>Sep</li><li>Oct</li><li>Nov</li><li>Dic</li></ol>
+    <ul class="barras">
+      <li style="--a:1.1;--b:7.1"><a class="trabajo" href="#clonai"><b>Clonai</b><span>Práctica profesional</span></a></li>
+      <li style="--a:7.1;--b:9"><a class="trabajo sigue" href="#clonai"><b>Clonai</b><span>Desarrollador</span></a></li>
+      <li style="--a:6;--b:9"><a class="empresa sigue" href="#cotizador"><b>Proyectos <i>para empresas</i></b></a></li>
+      <li style="--a:3;--b:9"><a class="personal sigue" href="#teamnotes"><b>TeamNotes</b></a></li>
+      <li style="--a:4;--b:5"><a class="personal" href="#velozmente"><b>VelozMente</b></a></li>
+      <li style="--a:7;--b:9"><a class="personal sigue" href="#metavestor"><b>MetaVestor</b></a></li>
+    </ul>
+  </div>
+  <div class="cargos">
+    <article id="clonai">
+      <p class="fecha">Desde noviembre de 2026</p>
+      <h3>Desarrollador Junior</h3>
+      <p class="donde">Clonai, agentes de IA por WhatsApp para restaurantes</p>
+      <ul>
+        <li>Diseñé la integración con varios proveedores de IA, con respaldo automático ante fallas.</li>
+        <li>Rediseñé las búsquedas del agente: la IA interpreta la solicitud y el sistema verifica los datos.</li>
+        <li>Aumenté la precisión de los controles que revisan sus respuestas.</li>
+        <li>Desarrollé un asistente que guía la configuración del producto paso a paso.</li>
+      </ul>
+    </article>
+    <article>
+      <p class="fecha">Mayo a noviembre de 2026</p>
+      <h3>Practicante de Ingeniería de Sistemas</h3>
+      <p class="donde">Clonai, con vinculación a término indefinido al finalizar</p>
+      <ul>
+        <li>Diseñé un sistema de versiones para probar cada cambio con un grupo reducido y revertirlo si es necesario.</li>
+        <li>Reduje el costo de la IA, con mediciones antes y después.</li>
+        <li>Diseñé una arquitectura de trabajo con IA: fábrica de software asistida y revisión independiente.</li>
+      </ul>
+    </article>
+    <article>
+      <p class="fecha">Desde octubre de 2026</p>
+      <h3>Desarrollador de soluciones de IA</h3>
+      <p class="donde">Proyectos para empresas</p>
+      <ul>
+        <li>Un agente que arma <a href="#cotizador">cotizaciones</a> por voz o chat.</li>
+        <li>La tercera versión de un sistema de <a href="#turnos">control de turnos</a>.</li>
+        <li>Un <a href="#armador">armador de agentes</a>, codiseñado entre dos personas.</li>
+      </ul>
+    </article>
+  </div>
+  <p class="aviso">El trabajo de Clonai no aparece en los videos ni en las capturas de esta página, porque es confidencial.</p>
+</section>
+
 <section class="entrada ancho" id="proyectos">
-  <h2>Once proyectos, y de quién es cada uno</h2>
+  <h2>Once proyectos, y de quién es&nbsp;cada&nbsp;uno</h2>
   <p>Ninguno de estos proyectos es de Clonai, la empresa donde trabajo. Cinco son personales, dos los hice para otras empresas, uno lo construimos entre dos personas y tres son de la universidad.</p>
   <p class="nota">Los videos se grabaron con las aplicaciones reales en funcionamiento. Los nombres, las marcas y los datos que aparecen son inventados. Los títulos resaltados en amarillo señalan la parte de inteligencia artificial.</p>
   <div class="filtros" role="group" aria-label="Filtrar los proyectos">
@@ -75,16 +133,17 @@
   </ul>
 </section>
 
-<div class="ancho">
+<div class="paneles">
 
-<article class="caso" id="teamnotes" data-tipo="personal">
+<span class="ancla" id="teamnotes" data-tipo="personal"></span>
+<article class="caso teamnotes" data-tipo="personal">
   <header>
     <span class="tipo personal">Proyecto personal</span>
     <h3><span class="nombre">TeamNotes</span>Aplicación de tareas, calendario, notas, alarmas e incidentes para personas y equipos, con un asistente de IA que organiza lo que se le escribe, se le dicta o se le muestra en una foto.</h3>
   </header>
   <div class="cuerpo">
     <div>
-      <div class="escenario telefonos" data-videos style="--tinte: light-dark(#cfe9e2, #16302b)">
+      <div class="escenario telefonos" data-videos>
         <video src="medios/teamnotes-pedido.mp4" poster="medios/teamnotes-hoy-movil.webp" muted loop playsinline preload="metadata" aria-label="Con una sola frase, el asistente crea una tarea, una alarma y una reunión"></video>
         <video src="medios/teamnotes-foto.mp4" poster="medios/teamnotes-mes-movil.webp" muted loop playsinline preload="metadata" aria-label="El asistente lee la foto de una cita médica y la agenda"></video>
         <video src="medios/teamnotes-paseo.mp4" poster="medios/teamnotes-notas-movil.webp" muted loop playsinline preload="metadata" aria-label="Recorrido por el calendario, las tareas, las notas y las alarmas"></video>
@@ -125,7 +184,8 @@
   </div>
 </article>
 
-<article class="caso" id="cotizador" data-tipo="empresa">
+<span class="ancla" id="cotizador" data-tipo="empresa"></span>
+<article class="caso cotizador" data-tipo="empresa">
   <header>
     <span class="tipo empresa">Para una empresa</span>
     <h3><span class="nombre">Cotizador</span>Agente que arma cotizaciones a partir de una conversación por voz o por chat, toma los productos y los precios del catálogo y entrega el documento en Word y PDF.</h3>
@@ -170,7 +230,8 @@
   </div>
 </article>
 
-<article class="caso" id="armador" data-tipo="compartido">
+<span class="ancla" id="armador" data-tipo="compartido"></span>
+<article class="caso armador" data-tipo="compartido">
   <header>
     <span class="tipo compartido">Hecho entre dos personas</span>
     <h3><span class="nombre">Armador de agentes</span>Herramienta visual para crear agentes de IA sin programar cada uno desde cero: se arrastran los pasos, las herramientas y los datos, se conversa con el agente para probarlo y se exporta listo para usar.</h3>
@@ -212,7 +273,8 @@
   </div>
 </article>
 
-<article class="caso" id="metavestor" data-tipo="personal">
+<span class="ancla" id="metavestor" data-tipo="personal"></span>
+<article class="caso metavestor" data-tipo="personal">
   <header>
     <span class="tipo personal">Proyecto personal</span>
     <h3><span class="nombre">MetaVestor</span>Plataforma de bolsa que reúne el seguimiento del portafolio, las métricas y la valoración de empresas, la comparación con el mercado y las proyecciones a futuro, y que también responde a asistentes de IA.</h3>
@@ -257,7 +319,8 @@
   </div>
 </article>
 
-<article class="caso" id="turnos" data-tipo="empresa">
+<span class="ancla" id="turnos" data-tipo="empresa"></span>
+<article class="caso turnos" data-tipo="empresa">
   <header>
     <span class="tipo empresa">Para una empresa</span>
     <h3><span class="nombre">Control de turnos</span>Sistema para coordinar equipos en puntos de venta: programa los eventos, registra la entrada con foto y ubicación, muestra las novedades en vivo y acompaña a cada persona con un chat de IA.</h3>
@@ -303,7 +366,8 @@
   </div>
 </article>
 
-<article class="caso" id="velozmente" data-tipo="personal">
+<span class="ancla" id="velozmente" data-tipo="personal"></span>
+<article class="caso velozmente" data-tipo="personal">
   <header>
     <span class="tipo personal">Proyecto personal</span>
     <h3><span class="nombre">VelozMente</span>Juego de palabras multijugador en tiempo real: aparece una sílaba, hay que escribir una palabra que la contenga antes de que estalle la bomba y todos ven en vivo lo que escriben los demás.</h3>
@@ -342,14 +406,15 @@
   </div>
 </article>
 
-<article class="caso" id="supervision" data-tipo="personal">
+<span class="ancla" id="supervision" data-tipo="personal"></span>
+<article class="caso supervision" data-tipo="personal">
   <header>
     <span class="tipo personal">Proyecto personal</span>
     <h3><span class="nombre">SuperVision</span>Panel para supervisar desde el celular a los asistentes de IA que programan en el computador: leer sus conversaciones, responderles, aprobar sus permisos y empezar trabajos nuevos.</h3>
   </header>
   <div class="cuerpo">
     <div>
-      <div class="escenario telefonos" data-videos style="--tinte: light-dark(#d8def0, #1c2233)">
+      <div class="escenario telefonos" data-videos>
         <video src="medios/supervision.mp4" poster="medios/supervision-lista.webp" muted loop playsinline preload="metadata" aria-label="Se aprueba desde el celular un permiso que pide el asistente"></video>
         <img src="medios/supervision-chat.webp" alt="El asistente pide permiso para ejecutar un comando" loading="lazy">
         <img src="medios/supervision-aprobado.webp" alt="Permiso aprobado en SuperVision" loading="lazy">
@@ -382,14 +447,15 @@
   </div>
 </article>
 
-<article class="caso" id="claude-bridge" data-tipo="personal">
+<span class="ancla" id="claude-bridge" data-tipo="personal"></span>
+<article class="caso solo-dibujo claude-bridge" data-tipo="personal">
   <header>
     <span class="tipo personal">Proyecto personal</span>
     <h3><span class="nombre">claude-bridge</span>Conexión para que dos asistentes de IA trabajen juntos en un mismo proyecto: se envían mensajes y archivos, comparten un plan y se reparten las tareas sin estorbarse.</h3>
   </header>
   <div class="cuerpo">
     <div>
-      <div class="escenario dibujo" style="--tinte: light-dark(#e4e7ee, #1a1f29)">
+      <div class="escenario dibujo">
         <div class="dos">
           <div class="charla"><b>Asistente A</b>
             <p class="mio" style="--n:0">Yo hago el formulario. ¿Tomas el servidor?</p>
@@ -431,14 +497,15 @@
   </div>
 </article>
 
-<article class="caso" id="memosauria" data-tipo="universidad">
+<span class="ancla" id="memosauria" data-tipo="universidad"></span>
+<article class="caso memosauria" data-tipo="universidad">
   <header>
     <span class="tipo universidad">Universidad, en equipo</span>
     <h3><span class="nombre">Memosauria</span>Aplicación móvil para estudiar jugando: la IA crea tarjetas de cualquier tema y se repasan con juegos, rachas diarias, torneos con ascensos y un dinosaurio que se personaliza.</h3>
   </header>
   <div class="cuerpo">
     <div>
-      <div class="escenario telefonos" data-videos style="--tinte: light-dark(#e3ecc4, #2a3119)">
+      <div class="escenario telefonos" data-videos>
         <video src="medios/memosauria.mp4" poster="medios/memosauria-dino.webp" muted loop playsinline preload="metadata" aria-label="Se crean tarjetas de un tema y se juega con ellas"></video>
         <img src="medios/memosauria-ranking.webp" alt="Clasificación del torneo de Memosauria" loading="lazy">
         <img src="medios/memosauria-estadisticas.webp" alt="Estadísticas de estudio de Memosauria" loading="lazy">
@@ -477,7 +544,8 @@
   </div>
 </article>
 
-<article class="caso" id="nexus" data-tipo="universidad">
+<span class="ancla" id="nexus" data-tipo="universidad"></span>
+<article class="caso nexus" data-tipo="universidad">
   <header>
     <span class="tipo universidad">Universidad, en equipo</span>
     <h3><span class="nombre">The Nexus Battles III</span>Videojuego web de batallas por turnos entre héroes, con cuentas de jugador, salas de partida y combates en línea.</h3>
@@ -510,14 +578,15 @@
   </div>
 </article>
 
-<article class="caso" id="archivos" data-tipo="universidad">
+<span class="ancla" id="archivos" data-tipo="universidad"></span>
+<article class="caso solo-dibujo archivos" data-tipo="universidad">
   <header>
     <span class="tipo universidad">Universidad</span>
     <h3><span class="nombre">Sistema de archivos distribuido</span>Almacenamiento que reparte los archivos entre varios computadores y guarda una copia de cada uno en otro equipo, con cuentas, carpetas, archivos compartidos y control del espacio.</h3>
   </header>
   <div class="cuerpo">
     <div>
-      <div class="escenario dibujo" style="--tinte: light-dark(#ecdff0, #2a1f2e)">
+      <div class="escenario dibujo">
         <svg viewBox="0 0 760 400" role="img" aria-label="La persona sube un archivo, el servidor lo guarda en un nodo y deja una copia en otro">
           <path class="via" d="M200 200H290M470 180L560 90M470 200H560M470 220L560 310"/>
           <rect class="caja" x="20" y="150" width="180" height="100" rx="10"/><text x="110" y="195" text-anchor="middle" font-weight="700">Usuario</text><text class="chico" x="110" y="222" text-anchor="middle">sube «informe»</text>
@@ -550,26 +619,18 @@
 
 </div>
 
-<section class="experiencia ancho" id="experiencia">
-  <h2>Experiencia y formación</h2>
-  <div class="cuerpo">
-    <div>
-      <h3>Desarrollador Junior en Clonai, IA para restaurantes</h3>
-      <p class="fecha">Noviembre de 2026 a la actualidad. Antes, practicante de Ingeniería de Sistemas e Informática, de mayo a noviembre de 2026</p>
-      <ul>
-        <li>Diseño de la arquitectura y desarrollo de agentes de IA que atienden clientes por WhatsApp.</li>
-        <li>Integración de varios proveedores de IA, con respaldo automático ante fallas.</li>
-        <li>Reducción del costo de la IA, con mediciones antes y después de cada cambio.</li>
-        <li>Sistema de versiones para probar los cambios con un grupo reducido y revertirlos si es necesario.</li>
-        <li>Arquitectura de trabajo con IA: fábrica de software asistida y revisión independiente.</li>
-      </ul>
-      <p class="aviso">El trabajo de Clonai no aparece en los videos ni en las capturas de esta página, porque es confidencial.</p>
-    </div>
-    <div class="estudios">
-      <div><h3>Ingeniería de Sistemas e Informática</h3><p>Universidad Pontificia Bolivariana, Bucaramanga. 2022 a 2026. Egresado, con grado previsto para inicios de 2027.</p></div>
-      <div><h3>Certificados</h3><p>Google Cloud Computing Foundations, de Google.<br>AWS Academy Cloud Architecting, de Amazon Web Services.<br>Proyecto integrador Memosauria, XXIX Jornada de Proyectos Integradores de la UPB.</p></div>
-      <div><h3>Inglés</h3><p>Nivel B2, certificado por IELTS.</p></div>
-    </div>
+<section class="formacion ancho" id="formacion">
+  <h2>Formación y herramientas</h2>
+  <div class="columnas">
+    <div><h3>Ingeniería de Sistemas e Informática</h3><p>Universidad Pontificia Bolivariana, Bucaramanga. 2022 a 2026. Egresado, con grado previsto para inicios de 2027.</p>
+      <h3>Certificados</h3><p>Google Cloud Computing Foundations, de Google.<br>AWS Academy Cloud Architecting, de Amazon Web Services.<br>Proyecto integrador Memosauria, XXIX Jornada de Proyectos Integradores de la UPB.</p>
+      <h3>Inglés</h3><p>Nivel B2, certificado por IELTS.</p></div>
+    <dl>
+      <div><dt>Inteligencia artificial</dt><dd>Arquitectura de agentes, diseño de prompts y herramientas, evaluación de modelos, MCP, AI SDK, Claude Code, Gemini, Claude y GPT-OSS</dd></div>
+      <div><dt>Arquitectura y backend</dt><dd>Microservicios, arquitectura hexagonal, TypeScript, Node.js, Python y Java</dd></div>
+      <div><dt>Frontend y móvil</dt><dd>React, Next.js, Flutter y aplicaciones web instalables</dd></div>
+      <div><dt>Nube y datos</dt><dd>Vercel, Cloudflare, AWS, Google Cloud, Convex, PostgreSQL, SQLite, MySQL y SQL Server</dd></div>
+    </dl>
   </div>
 </section>
 </main>
@@ -577,7 +638,7 @@
 <footer class="pie-de-pagina" id="contacto">
   <div class="ancho">
     <h2>Contacto</h2>
-    <p>Bucaramanga, Colombia. Con gusto cuento más sobre cualquiera de estos proyectos.</p>
+    <p>Con gusto cuento más sobre cualquiera de estos proyectos. Vivo en Bucaramanga, Colombia.</p>
     <div class="contacto">
       <a href="mailto:juandavid.jdlea@gmail.com">juandavid.jdlea@gmail.com</a>
       <a href="https://github.com/JD93Lopez">github.com/JD93Lopez</a>
@@ -589,6 +650,6 @@
   <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
   <div><button class="antes" type="button">Anterior</button><p></p><button class="despues" type="button">Siguiente</button><button class="cerrar" type="button">Cerrar</button></div>
 </dialog>
-<script src="guion.js" defer></script>
+<script src="guion.js?v=2" defer></script>
 </body>
 </html>
