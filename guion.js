@@ -99,3 +99,10 @@ for (const f of $$('.fotos')) { const suyas = $$('button', f); suyas.forEach((b,
 $('.antes', visor).onclick = () => muestra(n - 1); $('.despues', visor).onclick = () => muestra(n + 1); $('.cerrar', visor).onclick = () => visor.close();
 visor.addEventListener('click', (e) => { if (e.target === visor) visor.close(); });
 visor.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') muestra(n - 1); if (e.key === 'ArrowRight') muestra(n + 1); });
+
+// Quien entra por un enlace directo, como los de la hoja de vida, cae justo en su proyecto aunque la letra o las fotos carguen después.
+if (location.hash.length > 1) {
+  let quien = true; for (const e of ['wheel', 'touchstart', 'keydown', 'pointerdown']) addEventListener(e, () => { quien = false; }, { once: true, passive: true });
+  const llega = () => { if (quien) { mide(); document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' }); } };
+  llega(); document.fonts.ready.then(llega); addEventListener('load', () => { llega(); setTimeout(llega, 400); });
+}
