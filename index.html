@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan David López Estupiñán · Desarrollador de software</title>
+<meta name="description" content="Desarrollador de software. Diseño agentes de IA y la arquitectura que los sostiene. Once proyectos en funcionamiento, con video y capturas.">
+<meta property="og:title" content="Juan David López Estupiñán · Desarrollador de software">
+<meta property="og:description" content="Once proyectos en funcionamiento, con video y capturas: personales, para empresas y de la universidad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jd93lopez.github.io/">
+<meta property="og:image" content="https://jd93lopez.github.io/medios/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_CO">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd43b'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-weight='900' font-size='15' fill='%231b1600'%3EJD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#proyectos">Ir a los proyectos</a>
+
+<nav class="barra" aria-label="Secciones">
+  <div class="ancho">
+    <a class="yo" href="#inicio">Juan David <span>López</span></a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<main>
+<section class="portada ancho" id="inicio">
+  <div class="texto">
+    <h1>Juan David López Estupiñán</h1>
+    <p class="oficio">Desarrollador de software. Diseño agentes de IA y la arquitectura que los sostiene.</p>
+    <p>Egresado de Ingeniería de Sistemas e Informática de la Universidad Pontificia Bolivariana, en Bucaramanga, con grado previsto para inicios de 2027. Aquí se puede ver en funcionamiento lo que he construido.</p>
+    <div class="acciones">
+      <a class="boton" href="#proyectos">Ver los proyectos</a>
+      <a href="mailto:juandavid.jdlea@gmail.com">Escribirme</a>
+      <a href="https://github.com/JD93Lopez">GitHub</a>
+    </div>
+  </div>
+  <div class="recorrido" data-videos>
+    <video src="medios/recorrido.mp4" muted loop playsinline preload="metadata" aria-label="Recorrido corto por siete de los proyectos"></video>
+    <div class="tramos"></div>
+    <div class="pie"><span class="tipo personal">Proyecto personal</span><a href="#velozmente">VelozMente</a><button class="pausa" type="button">Pausar</button></div>
+  </div>
+</section>
+
+<section class="entrada ancho" id="proyectos">
+  <h2>Once proyectos, y de quién es cada uno</h2>
+  <p>Ninguno de estos proyectos es de Clonai, la empresa donde trabajo. Cinco son personales, dos los hice para otras empresas, uno lo construimos entre dos personas y tres son de la universidad.</p>
+  <p class="nota">Los videos se grabaron con las aplicaciones reales en funcionamiento. Los nombres, las marcas y los datos que aparecen son inventados. Los títulos resaltados en amarillo señalan la parte de inteligencia artificial.</p>
+  <div class="filtros" role="group" aria-label="Filtrar los proyectos">
+    <button type="button" value="todos" aria-pressed="true">Todos <span>11</span></button>
+    <button type="button" class="personal" value="personal" aria-pressed="false">Personales <span>5</span></button>
+    <button type="button" class="empresa" value="empresa" aria-pressed="false">Para empresas <span>2</span></button>
+    <button type="button" class="compartido" value="compartido" aria-pressed="false">Entre dos personas <span>1</span></button>
+    <button type="button" class="universidad" value="universidad" aria-pressed="false">Universidad <span>3</span></button>
+  </div>
+  <ul class="indice">
+    <li data-tipo="personal"><a class="personal" href="#teamnotes"><b>TeamNotes</b><span>Agenda con asistente</span></a></li>
+    <li data-tipo="empresa"><a class="empresa" href="#cotizador"><b>Cotizador</b><span>Cotizar hablando</span></a></li>
+    <li data-tipo="compartido"><a class="compartido" href="#armador"><b>Armador de agentes</b><span>Crear agentes de IA</span></a></li>
+    <li data-tipo="personal"><a class="personal" href="#metavestor"><b>MetaVestor</b><span>Bolsa y portafolio</span></a></li>
+    <li data-tipo="empresa"><a class="empresa" href="#turnos"><b>Control de turnos</b><span>Equipos en tiendas</span></a></li>
+    <li data-tipo="personal"><a class="personal" href="#velozmente"><b>VelozMente</b><span>Juego en vivo</span></a></li>
+    <li data-tipo="personal"><a class="personal" href="#supervision"><b>SuperVision</b><span>IA desde el celular</span></a></li>
+    <li data-tipo="personal"><a class="personal" href="#claude-bridge"><b>claude-bridge</b><span>Dos IA en equipo</span></a></li>
+    <li data-tipo="universidad"><a class="universidad" href="#memosauria"><b>Memosauria</b><span>Estudiar jugando</span></a></li>
+    <li data-tipo="universidad"><a class="universidad" href="#nexus"><b>The Nexus Battles III</b><span>Batallas por turnos</span></a></li>
+    <li data-tipo="universidad"><a class="universidad" href="#archivos"><b>Archivos distribuidos</b><span>Copias entre equipos</span></a></li>
+  </ul>
+</section>
+
+<div class="ancho">
+
+<article class="caso" id="teamnotes" data-tipo="personal">
+  <header>
+    <span class="tipo personal">Proyecto personal</span>
+    <h3><span class="nombre">TeamNotes</span>Aplicación de tareas, calendario, notas, alarmas e incidentes para personas y equipos, con un asistente de IA que organiza lo que se le escribe, se le dicta o se le muestra en una foto.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario telefonos" data-videos style="--tinte: light-dark(#cfe9e2, #16302b)">
+        <video src="medios/teamnotes-pedido.mp4" poster="medios/teamnotes-hoy-movil.webp" muted loop playsinline preload="metadata" aria-label="Con una sola frase, el asistente crea una tarea, una alarma y una reunión"></video>
+        <video src="medios/teamnotes-foto.mp4" poster="medios/teamnotes-mes-movil.webp" muted loop playsinline preload="metadata" aria-label="El asistente lee la foto de una cita médica y la agenda"></video>
+        <video src="medios/teamnotes-paseo.mp4" poster="medios/teamnotes-notas-movil.webp" muted loop playsinline preload="metadata" aria-label="Recorrido por el calendario, las tareas, las notas y las alarmas"></video>
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>Una frase, una foto y un recorrido por la aplicación.</span><span>Videos: <a href="medios/teamnotes-pedido.mp4">la frase</a>, <a href="medios/teamnotes-foto.mp4">la foto</a>, <a href="medios/teamnotes-paseo.mp4">el recorrido</a></span></p>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/teamnotes-tablero.webp" alt="Tablero de TeamNotes con las tareas por columnas" loading="lazy"><span>Tablero del equipo</span></button></li>
+        <li><button type="button"><img src="medios/teamnotes-calendario.webp" alt="Calendario semanal de TeamNotes" loading="lazy"><span>Calendario semanal</span></button></li>
+        <li><button type="button"><img src="medios/teamnotes-analitica.webp" alt="Analítica de tareas en TeamNotes" loading="lazy"><span>Analítica</span></button></li>
+        <li><button type="button"><img src="medios/teamnotes-notas.webp" alt="Notas de colores en TeamNotes" loading="lazy"><span>Notas</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que hace la IA</span></h4>
+        <ul>
+          <li>Entiende varios pedidos en una sola frase y reparte cada uno a un agente especializado: tareas, eventos, alarmas, notas, avisos, incidentes o búsquedas.</li>
+          <li>Lee una foto, por ejemplo la de una cita médica, y propone el evento con su alarma.</li>
+          <li>Muestra lo que va a hacer y no cambia nada hasta que la persona confirma.</li>
+          <li>Si un modelo de IA falla o se agota, continúa con el siguiente.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Ordena las tareas con una prioridad calculada y las muestra en lista, tablero o calendario, donde se mueven arrastrando.</li>
+          <li>Maneja equipos con roles, avisos al celular y seguimiento de incidentes.</li>
+          <li>Activa cada cambio primero para unos usuarios. Así se probó el rediseño que se ve aquí.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Personal</dd></div>
+        <div><dt>Mi parte</dt><dd>Todo el proyecto</dd></div>
+        <div><dt>Hecho con</dt><dd>JavaScript, Node.js, SQLite y Gemini. Aplicación web instalable y Android</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="cotizador" data-tipo="empresa">
+  <header>
+    <span class="tipo empresa">Para una empresa</span>
+    <h3><span class="nombre">Cotizador</span>Agente que arma cotizaciones a partir de una conversación por voz o por chat, toma los productos y los precios del catálogo y entrega el documento en Word y PDF.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario" data-videos>
+        <video src="medios/cotizador.mp4" poster="medios/cotizador-2.webp" muted loop playsinline preload="metadata" aria-label="El agente arma una cotización a partir de una frase"></video>
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>De una frase a la cotización completa. La marca es inventada.</span><a href="medios/cotizador.mp4">Abrir el video</a></p>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/cotizador-2.webp" alt="Cotización armada por el agente" loading="lazy"><span>Cotización armada</span></button></li>
+        <li><button type="button"><img src="medios/cotizador-pdf.webp" alt="Cotización en PDF con membrete de ejemplo" loading="lazy"><span>El PDF que recibe el cliente</span></button></li>
+        <li><button type="button"><img src="medios/cotizador-catalogo.webp" alt="Catálogo de productos del cotizador" loading="lazy"><span>Catálogo</span></button></li>
+        <li><button type="button"><img src="medios/cotizador-ajustes.webp" alt="Ajustes del cotizador" loading="lazy"><span>Ajustes</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que hace la IA</span></h4>
+        <ul>
+          <li>Convierte un pedido hablado o escrito en filas con producto, cantidad y descripción.</li>
+          <li>Busca cada producto en el catálogo. Los totales los calcula el sistema, no el modelo.</li>
+          <li>Tiene un tope de gasto diario y cambia de modelo si uno no responde.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Genera Word y PDF con el membrete y la plantilla de cada empresa.</li>
+          <li>La persona revisa, corrige y aprueba antes de entregar.</li>
+          <li>Guarda el registro de los cambios de cada cotización.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Lo hice para una empresa</dd></div>
+        <div><dt>Mi parte</dt><dd>Diseño y desarrollo</dd></div>
+        <div><dt>Hecho con</dt><dd>TypeScript, React y Gemini</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="armador" data-tipo="compartido">
+  <header>
+    <span class="tipo compartido">Hecho entre dos personas</span>
+    <h3><span class="nombre">Armador de agentes</span>Herramienta visual para crear agentes de IA sin programar cada uno desde cero: se arrastran los pasos, las herramientas y los datos, se conversa con el agente para probarlo y se exporta listo para usar.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario" data-videos>
+        <video src="medios/armador.mp4" poster="medios/armador-flujo.webp" muted loop playsinline preload="metadata" aria-label="Se arma el agente de recepción de una clínica veterinaria"></video>
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>Un agente de ejemplo que agenda citas en una clínica veterinaria.</span><a href="medios/armador.mp4">Abrir el video</a></p>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/armador-flujo.webp" alt="Pasos del agente en el armador" loading="lazy"><span>Los pasos del agente</span></button></li>
+        <li><button type="button"><img src="medios/armador-paso.webp" alt="Detalle de un paso del agente" loading="lazy"><span>El detalle de un paso</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que hace la IA</span></h4>
+        <ul>
+          <li>El agente sigue los pasos dibujados y en cada uno ve solo las herramientas y los datos que necesita.</li>
+          <li>Un agente principal puede apoyarse en otros especializados.</li>
+          <li>Lo delicado, como un aviso o una confirmación, puede ir con texto fijo para que la IA no lo altere.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Permite conversar con el agente en la misma pantalla para probarlo.</li>
+          <li>Lo exporta para usarlo dentro de otra aplicación.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>De dos personas</dd></div>
+        <div><dt>Mi parte</dt><dd>Diseño y desarrollo, compartidos</dd></div>
+        <div><dt>Hecho con</dt><dd>TypeScript, React y Gemini</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="metavestor" data-tipo="personal">
+  <header>
+    <span class="tipo personal">Proyecto personal</span>
+    <h3><span class="nombre">MetaVestor</span>Plataforma de bolsa que reúne el seguimiento del portafolio, las métricas y la valoración de empresas, la comparación con el mercado y las proyecciones a futuro, y que también responde a asistentes de IA.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario" data-videos>
+        <video src="medios/metavestor.mp4" poster="medios/metavestor-resumen.webp" muted loop playsinline preload="metadata" aria-label="Recorrido por el portafolio, las posiciones y las proyecciones de MetaVestor"></video>
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>Los precios son reales; el portafolio es inventado.</span><a href="medios/metavestor.mp4">Abrir el video</a></p>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/metavestor-proyeccion.webp" alt="Proyección del portafolio" loading="lazy"><span>Proyección a futuro</span></button></li>
+        <li><button type="button"><img src="medios/metavestor-ficha.webp" alt="Ficha de una empresa" loading="lazy"><span>Ficha de una empresa</span></button></li>
+        <li><button type="button"><img src="medios/metavestor-prediccion.webp" alt="Predicción por probabilidades" loading="lazy"><span>Probabilidades</span></button></li>
+        <li><button type="button"><img src="medios/metavestor-posiciones.webp" alt="Posiciones del portafolio" loading="lazy"><span>Posiciones</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que aporta a la IA</span></h4>
+        <ul>
+          <li>Incluye un servidor MCP, el estándar para conectar asistentes de IA con otros sistemas. Un asistente como Claude puede consultar precios, métricas y valoraciones.</li>
+          <li>El asistente responde con los cálculos de la plataforma en vez de inventar las cifras.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Estima el valor de una empresa y lo compara con su precio.</li>
+          <li>Proyecta el portafolio a 2 y 5 años y a décadas, junto al índice S&amp;P 500.</li>
+          <li>Expresa las predicciones como probabilidades y mide su acierto contra la historia.</li>
+          <li>Permite cambiar la fuente de los datos sin tocar el resto del sistema.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Personal</dd></div>
+        <div><dt>Mi parte</dt><dd>Todo el proyecto</dd></div>
+        <div><dt>Hecho con</dt><dd>Python, JavaScript y MCP</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="turnos" data-tipo="empresa">
+  <header>
+    <span class="tipo empresa">Para una empresa</span>
+    <h3><span class="nombre">Control de turnos</span>Sistema para coordinar equipos en puntos de venta: programa los eventos, registra la entrada con foto y ubicación, muestra las novedades en vivo y acompaña a cada persona con un chat de IA.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario" data-videos>
+        <video src="medios/turnos.mp4" poster="medios/turnos-eventos.webp" muted loop playsinline preload="metadata" aria-label="Se arma un evento con piezas y se revisa el día en vivo"></video>
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>Un evento se arma juntando el punto, la persona, el turno y el día.</span><span>Videos: <a href="medios/turnos.mp4">la oficina</a>, <a href="medios/turnos-chat.mp4">el celular</a></span></p>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/turnos-hoy.webp" alt="Turnos del día en vivo" loading="lazy"><span>El día en vivo</span></button></li>
+        <li><button type="button"><img src="medios/turnos-semana.webp" alt="Programación de la semana" loading="lazy"><span>La semana</span></button></li>
+        <li><button type="button"><img src="medios/turnos-novedades.webp" alt="Novedades reportadas por el equipo" loading="lazy"><span>Novedades</span></button></li>
+        <li><button type="button"><img src="medios/turnos-movil-chat.webp" alt="Chat acompañante en el celular" loading="lazy"><span>El chat en el celular</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que hace la IA</span></h4>
+        <ul>
+          <li>Conversa con la persona durante su turno y resuelve sus dudas.</li>
+          <li>Si cuenta un problema, lo registra como novedad y señala si es urgente o sensible.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Registra la entrada con foto y ubicación desde el celular.</li>
+          <li>Muestra la operación en vivo, por semana, por calendario y por campaña.</li>
+          <li>Da a cada supervisor acceso solo a lo que le corresponde.</li>
+          <li>Exporta a Excel.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Lo hice para una empresa</dd></div>
+        <div><dt>Mi parte</dt><dd>Desarrollo de la tercera versión</dd></div>
+        <div><dt>Hecho con</dt><dd>React, TypeScript y Supabase. Aplicación web instalable</dd></div>
+        <div><dt>En el video</dt><dd>Marcas y personas inventadas; la conversación del chat es de ejemplo</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="velozmente" data-tipo="personal">
+  <header>
+    <span class="tipo personal">Proyecto personal</span>
+    <h3><span class="nombre">VelozMente</span>Juego de palabras multijugador en tiempo real: aparece una sílaba, hay que escribir una palabra que la contenga antes de que estalle la bomba y todos ven en vivo lo que escriben los demás.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario" data-videos>
+        <video src="medios/velozmente.mp4" poster="medios/velozmente-juego.webp" muted loop playsinline preload="metadata" aria-label="Partida de VelozMente con cuatro jugadores"></video>
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>Una partida entre cuatro jugadores.</span><a href="medios/velozmente.mp4">Abrir el video</a></p>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/velozmente-inicio.webp" alt="Inicio de VelozMente" loading="lazy"><span>Inicio</span></button></li>
+        <li><button type="button"><img src="medios/velozmente-sala.webp" alt="Sala de espera de VelozMente" loading="lazy"><span>Sala de espera</span></button></li>
+        <li><button type="button"><img src="medios/velozmente-juego.webp" alt="Partida en curso" loading="lazy"><span>Partida</span></button></li>
+        <li><button type="button"><img src="medios/velozmente-juego2.webp" alt="Turno de un jugador" loading="lazy"><span>Turno en vivo</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section>
+        <h4>Lo más interesante</h4>
+        <ul>
+          <li>Valida cada palabra al instante contra un diccionario de 666.921 palabras en español.</li>
+          <li>Transmite letra por letra lo que escribe cada jugador.</li>
+          <li>Si alguien pierde la conexión, puede volver a su partida.</li>
+          <li>Tiene 11 modos de juego, 26 personajes y una tienda que solo cambia la apariencia, sin dar ventajas.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Personal</dd></div>
+        <div><dt>Mi parte</dt><dd>Todo el proyecto</dd></div>
+        <div><dt>Hecho con</dt><dd>Node.js, WebSockets y JavaScript</dd></div>
+        <div><dt>Dónde verlo</dt><dd><a href="https://velozmente.onrender.com">Jugar en velozmente.onrender.com</a>. La primera carga puede tardar cerca de un minuto</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="supervision" data-tipo="personal">
+  <header>
+    <span class="tipo personal">Proyecto personal</span>
+    <h3><span class="nombre">SuperVision</span>Panel para supervisar desde el celular a los asistentes de IA que programan en el computador: leer sus conversaciones, responderles, aprobar sus permisos y empezar trabajos nuevos.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario telefonos" data-videos style="--tinte: light-dark(#d8def0, #1c2233)">
+        <video src="medios/supervision.mp4" poster="medios/supervision-lista.webp" muted loop playsinline preload="metadata" aria-label="Se aprueba desde el celular un permiso que pide el asistente"></video>
+        <img src="medios/supervision-chat.webp" alt="El asistente pide permiso para ejecutar un comando" loading="lazy">
+        <img src="medios/supervision-aprobado.webp" alt="Permiso aprobado en SuperVision" loading="lazy">
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>El asistente pide permiso y se aprueba desde el celular.</span><a href="medios/supervision.mp4">Abrir el video</a></p>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que aporta al trabajo con IA</span></h4>
+        <ul>
+          <li>Reúne en una sola lista los chats de Claude Code e indica cuáles esperan una respuesta.</li>
+          <li>Permite aprobar o rechazar cada acción que el asistente quiere ejecutar.</li>
+          <li>Avisa al celular cuando un trabajo termina o necesita a la persona.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Permite responder y crear chats nuevos sin estar frente al computador.</li>
+          <li>Funciona solo con Node.js, sin instalar ninguna librería adicional.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Personal</dd></div>
+        <div><dt>Mi parte</dt><dd>Todo el proyecto</dd></div>
+        <div><dt>Hecho con</dt><dd>Node.js, JavaScript y Claude Code</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="claude-bridge" data-tipo="personal">
+  <header>
+    <span class="tipo personal">Proyecto personal</span>
+    <h3><span class="nombre">claude-bridge</span>Conexión para que dos asistentes de IA trabajen juntos en un mismo proyecto: se envían mensajes y archivos, comparten un plan y se reparten las tareas sin estorbarse.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario dibujo" style="--tinte: light-dark(#e4e7ee, #1a1f29)">
+        <div class="dos">
+          <div class="charla"><b>Asistente A</b>
+            <p class="mio" style="--n:0">Yo hago el formulario. ¿Tomas el servidor?</p>
+            <p style="--n:1">Sí. Reservo la carpeta «servidor».</p>
+            <p class="mio" style="--n:4">Recibido. Conecto el formulario.</p>
+          </div>
+          <div class="charla"><b>Asistente B</b>
+            <p style="--n:.5">Yo hago el formulario. ¿Tomas el servidor?</p>
+            <p class="mio" style="--n:1.5">Sí. Reservo la carpeta «servidor».</p>
+            <p class="mio" style="--n:3">Listo. Te envío el contrato de datos.</p>
+          </div>
+        </div>
+        <p class="plan">Plan compartido: servidor, terminado · formulario, en curso · pruebas, pendiente</p>
+      </div>
+      <p class="bajo"><span>Ilustración: es una herramienta sin pantallas propias.</span></p>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que aporta al trabajo con IA</span></h4>
+        <ul>
+          <li>Da a cada asistente 22 herramientas para comunicarse y coordinarse, mediante el estándar MCP.</li>
+          <li>Un asistente reserva lo que va a modificar, para que el otro no lo cambie al mismo tiempo.</li>
+          <li>El plan y las tareas quedan a la vista de los dos.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Funciona en un solo computador o entre dos, a través de internet.</li>
+          <li>Tiene 207 pruebas automáticas y no depende de librerías externas.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Personal</dd></div>
+        <div><dt>Mi parte</dt><dd>Todo el proyecto</dd></div>
+        <div><dt>Hecho con</dt><dd>Node.js, MCP y Claude Code</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="memosauria" data-tipo="universidad">
+  <header>
+    <span class="tipo universidad">Universidad, en equipo</span>
+    <h3><span class="nombre">Memosauria</span>Aplicación móvil para estudiar jugando: la IA crea tarjetas de cualquier tema y se repasan con juegos, rachas diarias, torneos con ascensos y un dinosaurio que se personaliza.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario telefonos" data-videos style="--tinte: light-dark(#e3ecc4, #2a3119)">
+        <video src="medios/memosauria.mp4" poster="medios/memosauria-dino.webp" muted loop playsinline preload="metadata" aria-label="Se crean tarjetas de un tema y se juega con ellas"></video>
+        <img src="medios/memosauria-ranking.webp" alt="Clasificación del torneo de Memosauria" loading="lazy">
+        <img src="medios/memosauria-estadisticas.webp" alt="Estadísticas de estudio de Memosauria" loading="lazy">
+        <button class="pausa" type="button">Pausar</button>
+      </div>
+      <p class="bajo"><span>Las tarjetas del video son de ejemplo.</span><a href="medios/memosauria.mp4">Abrir el video</a></p>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/memosauria-tarjetas.webp" alt="Tarjetas de estudio" loading="lazy"><span>Tarjetas</span></button></li>
+        <li><button type="button"><img src="medios/memosauria-parejas.webp" alt="Juego de parejas" loading="lazy"><span>Paleoparejas</span></button></li>
+        <li><button type="button"><img src="medios/memosauria-biomas.webp" alt="Biomas de Memosauria" loading="lazy"><span>Biomas</span></button></li>
+        <li><button type="button"><img src="medios/memosauria-dino.webp" alt="Dinosaurio que se personaliza" loading="lazy"><span>El dinosaurio</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section class="ia">
+        <h4><span>Lo que hace la IA</span></h4>
+        <ul>
+          <li>Crea las preguntas y las respuestas de las tarjetas a partir del tema que escribe el estudiante, con el modelo LLaMA.</li>
+        </ul>
+      </section>
+      <section>
+        <h4>Qué más hace</h4>
+        <ul>
+          <li>Repasa con dos juegos: Paleopreguntas y Paleoparejas.</li>
+          <li>Motiva con una racha diaria, una clasificación con ascensos y estadísticas.</li>
+          <li>Permite vestir al dinosaurio con lo que se gana al estudiar.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Proyecto integrador en equipo, UPB, 2025</dd></div>
+        <div><dt>Mi parte</dt><dd>Gran parte de la aplicación móvil y de los servicios</dd></div>
+        <div><dt>Hecho con</dt><dd>Flutter, TypeScript, Python y LLaMA</dd></div>
+        <div><dt>Dónde verlo</dt><dd>Código de la <a href="https://github.com/JD93Lopez/pi3_front_flutter_app">aplicación</a>, los <a href="https://github.com/JD93Lopez/pi3_server_backend">servicios</a> y la <a href="https://github.com/JD93Lopez/pi3_server_ia">IA</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="nexus" data-tipo="universidad">
+  <header>
+    <span class="tipo universidad">Universidad, en equipo</span>
+    <h3><span class="nombre">The Nexus Battles III</span>Videojuego web de batallas por turnos entre héroes, con cuentas de jugador, salas de partida y combates en línea.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario"><img src="medios/nexus-1.webp" alt="Portada de The Nexus Battles III" loading="lazy"></div>
+      <ul class="fotos">
+        <li><button type="button"><img src="medios/nexus-1.webp" alt="Portada del juego" loading="lazy"><span>Portada</span></button></li>
+        <li><button type="button"><img src="medios/nexus-2.webp" alt="Inicio de sesión del juego" loading="lazy"><span>Inicio de sesión</span></button></li>
+        <li><button type="button"><img src="medios/nexus-3.webp" alt="Registro de jugadores" loading="lazy"><span>Registro</span></button></li>
+        <li><button type="button"><img src="medios/nexus-4.webp" alt="Salas de partida" loading="lazy"><span>Salas de partida</span></button></li>
+      </ul>
+    </div>
+    <div class="detalle">
+      <section>
+        <h4>Qué hace</h4>
+        <ul>
+          <li>Enfrenta a los jugadores por turnos, cada uno con su héroe.</li>
+          <li>Permite crear salas y entrar a las de otros.</li>
+          <li>Sincroniza la partida entre los navegadores en tiempo real.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Proyecto de curso en equipo, UPB</dd></div>
+        <div><dt>Mi parte</dt><dd>Inicio de sesión y registro, conexión con el servidor y carga de los héroes</dd></div>
+        <div><dt>Hecho con</dt><dd>Angular, TypeScript, Python y Socket.IO</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article class="caso" id="archivos" data-tipo="universidad">
+  <header>
+    <span class="tipo universidad">Universidad</span>
+    <h3><span class="nombre">Sistema de archivos distribuido</span>Almacenamiento que reparte los archivos entre varios computadores y guarda una copia de cada uno en otro equipo, con cuentas, carpetas, archivos compartidos y control del espacio.</h3>
+  </header>
+  <div class="cuerpo">
+    <div>
+      <div class="escenario dibujo" style="--tinte: light-dark(#ecdff0, #2a1f2e)">
+        <svg viewBox="0 0 760 400" role="img" aria-label="La persona sube un archivo, el servidor lo guarda en un nodo y deja una copia en otro">
+          <path class="via" d="M200 200H290M470 180L560 90M470 200H560M470 220L560 310"/>
+          <rect class="caja" x="20" y="150" width="180" height="100" rx="10"/><text x="110" y="195" text-anchor="middle" font-weight="700">Usuario</text><text class="chico" x="110" y="222" text-anchor="middle">sube «informe»</text>
+          <rect class="caja" x="290" y="140" width="180" height="120" rx="10"/><text x="380" y="190" text-anchor="middle" font-weight="700">Servidor</text><text class="chico" x="380" y="217" text-anchor="middle">decide dónde va</text>
+          <rect class="caja" x="560" y="40" width="180" height="96" rx="10"/><text x="575" y="70" font-weight="700">Nodo 1</text><rect class="ficha" x="575" y="84" width="104" height="34" rx="6"/><text x="627" y="107" text-anchor="middle" class="sobre">informe</text>
+          <rect class="caja" x="560" y="152" width="180" height="96" rx="10"/><text x="575" y="182" font-weight="700">Nodo 2</text><text class="chico" x="575" y="214">otros archivos</text>
+          <rect class="caja" x="560" y="264" width="180" height="96" rx="10"/><text x="575" y="294" font-weight="700">Nodo 3</text><rect class="ficha" x="575" y="308" width="104" height="34" rx="6"/><text x="627" y="331" text-anchor="middle" class="sobre">copia</text>
+        </svg>
+      </div>
+      <p class="bajo"><span>Ilustración: es un sistema sin pantallas propias.</span></p>
+    </div>
+    <div class="detalle">
+      <section>
+        <h4>Qué hace</h4>
+        <ul>
+          <li>Permite subir, descargar, mover, compartir y eliminar archivos y carpetas.</li>
+          <li>Guarda una copia de respaldo de cada archivo en otro nodo.</li>
+          <li>Informa el espacio que usa cada cuenta y el estado de cada nodo.</li>
+        </ul>
+      </section>
+      <dl class="creditos">
+        <div><dt>De quién es</dt><dd>Proyecto de curso, UPB</dd></div>
+        <div><dt>Mi parte</dt><dd>El desarrollo del código publicado</dd></div>
+        <div><dt>Hecho con</dt><dd>Java, SOAP y RMI</dd></div>
+        <div><dt>Dónde verlo</dt><dd><a href="https://github.com/JD93Lopez/sistema-de-archivos-distribuido">Código en GitHub</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+</div>
+
+<section class="experiencia ancho" id="experiencia">
+  <h2>Experiencia y formación</h2>
+  <div class="cuerpo">
+    <div>
+      <h3>Desarrollador Junior en Clonai, IA para restaurantes</h3>
+      <p class="fecha">Noviembre de 2026 a la actualidad. Antes, practicante de Ingeniería de Sistemas e Informática, de mayo a noviembre de 2026</p>
+      <ul>
+        <li>Diseño de la arquitectura y desarrollo de agentes de IA que atienden clientes por WhatsApp.</li>
+        <li>Integración de varios proveedores de IA, con respaldo automático ante fallas.</li>
+        <li>Reducción del costo de la IA, con mediciones antes y después de cada cambio.</li>
+        <li>Sistema de versiones para probar los cambios con un grupo reducido y revertirlos si es necesario.</li>
+        <li>Arquitectura de trabajo con IA: fábrica de software asistida y revisión independiente.</li>
+      </ul>
+      <p class="aviso">El trabajo de Clonai no aparece en los videos ni en las capturas de esta página, porque es confidencial.</p>
+    </div>
+    <div class="estudios">
+      <div><h3>Ingeniería de Sistemas e Informática</h3><p>Universidad Pontificia Bolivariana, Bucaramanga. 2022 a 2026. Egresado, con grado previsto para inicios de 2027.</p></div>
+      <div><h3>Certificados</h3><p>Google Cloud Computing Foundations, de Google.<br>AWS Academy Cloud Architecting, de Amazon Web Services.<br>Proyecto integrador Memosauria, XXIX Jornada de Proyectos Integradores de la UPB.</p></div>
+      <div><h3>Inglés</h3><p>Nivel B2, certificado por IELTS.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie-de-pagina" id="contacto">
+  <div class="ancho">
+    <h2>Contacto</h2>
+    <p>Bucaramanga, Colombia. Con gusto cuento más sobre cualquiera de estos proyectos.</p>
+    <div class="contacto">
+      <a href="mailto:juandavid.jdlea@gmail.com">juandavid.jdlea@gmail.com</a>
+      <a href="https://github.com/JD93Lopez">github.com/JD93Lopez</a>
+    </div>
+  </div>
+</footer>
+
+<dialog aria-label="Captura en grande">
+  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+  <div><button class="antes" type="button">Anterior</button><p></p><button class="despues" type="button">Siguiente</button><button class="cerrar" type="button">Cerrar</button></div>
+</dialog>
+<script src="guion.js" defer></script>
+</body>
+</html>
